@@ -40,7 +40,7 @@ for package in packages:
         agent_pos = agents[agent]
 
         dist = cal_dist(agent_pos, warehouse_pos)
-
+ 
         if dist < shortest:
             shortest = dist
             nearest = agent
